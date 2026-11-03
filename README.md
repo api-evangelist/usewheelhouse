@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Wheelhouse is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.usewheelhouse.com
+Wheelhouse provides a Revenue Management API for short- and mid-term rental businesses, offering dynamic pricing, performance analytics, and tools to maximize revenue and streamline operations across global markets.
+
+**Areas:** Revenue Management · Short-Term Rentals · Mid-Term Rentals · Pricing API · Analytics
+
+## Wheelhouse on APIs.io
+
+Everything profiled for Wheelhouse is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usewheelhouse/](https://apis.io/providers/usewheelhouse/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Wheelhouse Revenue Management API](https://apis.io/apis/usewheelhouse/wheelhouse-revenue-management-api/) — Revenue Management API for short- and mid-term rental businesses.
+- [Wheelhouse API](https://apis.io/apis/usewheelhouse/usewheelhouse-api/) — Wheelhouse API as documented publicly: 49 operations. Contract generated from the documentation by API Evangelist (2026-11-03); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Usewheelhouse Webhooks](https://apis.io/asyncapis/usewheelhouse/usewheelhouse-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetListingsListingidNotesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-get-listings-listingid-notes-response/)
+- [PostListingsListingidNotesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-post-listings-listingid-notes-response/)
+- [PutListingsListingidCustomRatesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-listings-listingid-custom-rates-response/)
+- [PutListingsListingidTagsResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-listings-listingid-tags-response/)
+- [PutPreferencesListingidCopyResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-preferences-listingid-copy-response/)
+- [PutPreferencesListingidResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-preferences-listingid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usewheelhouse Context](https://apis.io/jsonld/usewheelhouse/usewheelhouse-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Wheelhouse API Rules](https://apis.io/rules/usewheelhouse/usewheelhouse-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Usewheelhouse Authentication](https://apis.io/security/usewheelhouse/usewheelhouse-authentication/)
+- [Usewheelhouse Domain Security](https://apis.io/security/usewheelhouse/usewheelhouse-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Usewheelhouse Plans Pricing](https://apis.io/plans/usewheelhouse/usewheelhouse-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.usewheelhouse.com)
+- [Documentation](https://docs.usewheelhouse.com/)
+- [Getting started](http://help.usewheelhouse.com/en/articles/15468234-getting-started-with-the-wheelhouse-rm-api)
+- [API reference](https://docs.usewheelhouse.com/rm/reference/wheelhouse-revenue-management-api)
+- [Pricing](https://www.usewheelhouse.com/pricing)
+- [Support](https://help.usewheelhouse.com)
+- [Changelog](https://docs.usewheelhouse.com/rm/changelog)
+- [Blog](https://www.usewheelhouse.com/blog)
+
+## API Evangelist rating
+
+**Kin Score 53.6** — developing · rubric 0.25.0 · scored 2026-11-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 55.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 52.1 |
+
+**Agent readiness 22.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usewheelhouse/](https://apis.io/providers/usewheelhouse/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wheelhouse: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usewheelhouse/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

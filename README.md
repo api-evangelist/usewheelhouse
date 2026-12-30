@@ -66,16 +66,38 @@
 
 Wheelhouse provides a Revenue Management API for short- and mid-term rental businesses, offering dynamic pricing, performance analytics, and tools to maximize revenue and streamline operations across global markets.
 
-**Areas:** Revenue Management · Short-Term Rentals · Mid-Term Rentals · Pricing API · Analytics
+**Areas:** Revenue Management · Short-Term Rental · Mid-Term Rentals · Pricing API · Analytics
 
 ## Wheelhouse on APIs.io
 
 Everything profiled for Wheelhouse is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usewheelhouse/](https://apis.io/providers/usewheelhouse/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (24)
 
-- [Wheelhouse Revenue Management API](https://apis.io/apis/usewheelhouse/wheelhouse-revenue-management-api/) — Revenue Management API for short- and mid-term rental businesses.
-- [Wheelhouse API](https://apis.io/apis/usewheelhouse/usewheelhouse-api/) — Wheelhouse API as documented publicly: 49 operations. Contract generated from the documentation by API Evangelist (2026-11-03); not the provider's own document.
+- [Wheelhouse Bulk API](https://apis.io/apis/usewheelhouse/usewheelhouse-bulk-api/) — Read the same data as a per-listing endpoint for many listings in one request, e.g. the price calendar of 100 listings over the holidays. Every bulk…
+- [Wheelhouse Calendar API](https://apis.io/apis/usewheelhouse/usewheelhouse-calendar-api/) — Fetch the price calendar for a listing. The calendar reflects current prices, availability, and booking state for each stay date.
+- [Wheelhouse Custom Rates API](https://apis.io/apis/usewheelhouse/usewheelhouse-custom-rates-api/) — Set and delete custom fixed or adjustment rates for specific date ranges on a listing.
+- [Wheelhouse Dynamic Sets API](https://apis.io/apis/usewheelhouse/usewheelhouse-dynamic-sets-api/) — Dynamic sets are user-curated sets of comparison listings used to track competitive performance. Use these endpoints to build a set from scratch (search for…
+- [Wheelhouse Feedback API](https://apis.io/apis/usewheelhouse/usewheelhouse-feedback-api/) — Tell the Wheelhouse team what worked, what broke, what was confusing, or what you could not do with this API. Feedback can come from a person or from an AI…
+- [Wheelhouse Hypothetical Listings API](https://apis.io/apis/usewheelhouse/usewheelhouse-hypothetical-listings-api/) — A hypothetical listing is one you describe rather than link from a channel: a location, a size and a few amenities. Use it to get market data and price…
+- [Wheelhouse Listing Flags API](https://apis.io/apis/usewheelhouse/usewheelhouse-listing-flags-api/) — Flags are system-managed tags that Wheelhouse sets automatically on listings to convey internal state or signals. Unlike user-defined tags, flags are…
+- [Wheelhouse Listing OTA Links API](https://apis.io/apis/usewheelhouse/usewheelhouse-listing-ota-links-api/) — Links from a listing to its pages on other booking platforms (Airbnb, Vrbo, Booking.com) and to its direct booking website. A link can come from more than…
+- [Wheelhouse Listing Preferences API](https://apis.io/apis/usewheelhouse/usewheelhouse-listing-preferences-api/) — Read and update detailed pricing preferences for listings, including base price, seasonality, discounts, min stay rules, and more. > **Note:** These…
+- [Wheelhouse Listing Tags API](https://apis.io/apis/usewheelhouse/usewheelhouse-listing-tags-api/) — Read and update user-defined tags on listings for filtering and grouping.
+- [Wheelhouse Listings API](https://apis.io/apis/usewheelhouse/usewheelhouse-listings-api/) — The Listings API from Wheelhouse, for listings.
+- [Wheelhouse Market Reports API](https://apis.io/apis/usewheelhouse/usewheelhouse-market-reports-api/) — Access aggregated market-level data for the markets in which the authenticated user has at least one Pro tier listing. Use these endpoints to retrieve…
+- [Wheelhouse Neighborhood Data API](https://apis.io/apis/usewheelhouse/usewheelhouse-neighborhood-data-api/) — > **Note:** Neighborhoods are called **Sub-Markets** in the Wheelhouse app. Daily neighborhood prices and occupancy for a listing's location, for context in…
+- [Wheelhouse Notes API](https://apis.io/apis/usewheelhouse/usewheelhouse-notes-api/) — Notes are user-created annotations on a listing, optionally tied to a date range, a settings category, and a reminder. Use these endpoints to fetch, create,…
+- [Wheelhouse Notifications API](https://apis.io/apis/usewheelhouse/usewheelhouse-notifications-api/) — The Notifications API from Wheelhouse, for notifications.
+- [Wheelhouse Preferences API](https://apis.io/apis/usewheelhouse/usewheelhouse-preferences-api/) — The Preferences API from Wheelhouse, for preferences.
+- [Wheelhouse Recommendations API](https://apis.io/apis/usewheelhouse/usewheelhouse-recommendations-api/) — Retrieve Wheelhouse price recommendations, base price suggestions, check-in/check-out calendars, min/max price calendars, and monthly seasonality factors.
+- [Wheelhouse Reservations API](https://apis.io/apis/usewheelhouse/usewheelhouse-reservations-api/) — Retrieve reservations for a listing.
+- [Wheelhouse Segments API](https://apis.io/apis/usewheelhouse/usewheelhouse-segments-api/) — The Segments API from Wheelhouse, for segments.
+- [Wheelhouse Sets API](https://apis.io/apis/usewheelhouse/usewheelhouse-sets-api/) — The Sets API from Wheelhouse, for sets.
+- [Wheelhouse Teams API](https://apis.io/apis/usewheelhouse/usewheelhouse-teams-api/) — The Teams API from Wheelhouse, for teams.
+- [Wheelhouse Usage API](https://apis.io/apis/usewheelhouse/usewheelhouse-usage-api/) — The Usage API from Wheelhouse, for usage.
+- [Wheelhouse Webhook Events API](https://apis.io/apis/usewheelhouse/usewheelhouse-webhook-events-api/) — The Webhook Events API from Wheelhouse, for webhook events.
+- [Wheelhouse Webhooks API](https://apis.io/apis/usewheelhouse/usewheelhouse-webhooks-api/) — The Webhooks API from Wheelhouse, for webhooks.
 
 ### Published properties
 
@@ -87,16 +109,28 @@ Event-driven and webhook contracts.
 
 - [Usewheelhouse Webhooks](https://apis.io/asyncapis/usewheelhouse/usewheelhouse-webhooks/)
 
-#### JSON Schema (6)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Wheelhouse Agentic Access](https://apis.io/agentic-access/usewheelhouse/usewheelhouse-agentic-access/)
+
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
+- [filter_backend_object](https://apis.io/schemas/usewheelhouse/usewheelhouse-filter-backend-object/)
 - [GetListingsListingidNotesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-get-listings-listingid-notes-response/)
+- [listing_kpis_response](https://apis.io/schemas/usewheelhouse/usewheelhouse-listing-kpis-response/)
+- [listing_preference_request](https://apis.io/schemas/usewheelhouse/usewheelhouse-listing-preference-request/)
+- [listing_preference_response](https://apis.io/schemas/usewheelhouse/usewheelhouse-listing-preference-response/)
+- [listing_response](https://apis.io/schemas/usewheelhouse/usewheelhouse-listing-response/)
 - [PostListingsListingidNotesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-post-listings-listingid-notes-response/)
 - [PutListingsListingidCustomRatesResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-listings-listingid-custom-rates-response/)
 - [PutListingsListingidTagsResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-listings-listingid-tags-response/)
 - [PutPreferencesListingidCopyResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-preferences-listingid-copy-response/)
 - [PutPreferencesListingidResponse](https://apis.io/schemas/usewheelhouse/usewheelhouse-put-preferences-listingid-response/)
+- [recommendations_response_data_item](https://apis.io/schemas/usewheelhouse/usewheelhouse-recommendations-response-data-item/)
 
 #### JSON-LD (1)
 
@@ -114,14 +148,20 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Usewheelhouse Authentication](https://apis.io/security/usewheelhouse/usewheelhouse-authentication/)
-- [Usewheelhouse Domain Security](https://apis.io/security/usewheelhouse/usewheelhouse-domain-security/)
+- [Wheelhouse Authentication](https://apis.io/security/usewheelhouse/usewheelhouse-authentication/)
+- [Wheelhouse Domain Security](https://apis.io/security/usewheelhouse/usewheelhouse-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Usewheelhouse Plans Pricing](https://apis.io/plans/usewheelhouse/usewheelhouse-plans-pricing/)
+- [Wheelhouse Plans Pricing](https://apis.io/plans/usewheelhouse/usewheelhouse-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Wheelhouse Rate Limits](https://apis.io/rate-limits/usewheelhouse/usewheelhouse-rate-limits/)
 
 ## Where to find this API
 
@@ -138,31 +178,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.6** — developing · rubric 0.25.0 · scored 2026-11-03
+**Kin Score 41.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 55.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 34.2 |
+| Discoverability | 75.0 |
+| Contract quality | 36.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 52.1 |
+| Access clarity | 44.7 |
 
-**Agent readiness 22.5** — agent-aware
+**Agent readiness 19.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -174,6 +214,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
